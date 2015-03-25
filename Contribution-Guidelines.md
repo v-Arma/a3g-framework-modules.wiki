@@ -17,6 +17,7 @@ if !(player diarySubjectExists "A3GFramework") then {
 # Required Files and Features
 - `README.md` in module root folder, this file should explain what the module does and how to use it and also how to install it if you are not using the framework.
 - module.hpp to register the module with the framework in module root folder.
+- All scripting files should be encapsulated in functions. All functions should reside in a `functions` folder. The only files in the module root directory should be the ones that you need to `#include`.
 
 # Naming Convention
 - All mission related config classes, ie. Functions, must be in files that reflect the class they should be in. If you need to add functions, put them in a `cfgFunctions.hpp` file. This does not mean your `cfgFunctions.hpp` file should contain the class `class Functions {}`. There's more than one module.
