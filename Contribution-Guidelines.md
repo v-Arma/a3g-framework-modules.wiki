@@ -22,3 +22,4 @@ if !(player diarySubjectExists "A3GFramework") then {
 # Naming Convention
 - All mission related config classes, ie. Functions, must be in files that reflect the class they should be in. If you need to add functions, put them in a `cfgFunctions.hpp` file. This does not mean your `cfgFunctions.hpp` file should contain the class `class Functions {}`. There's more than one module.
 - The settings file should be called `settings.hpp`.
+- All variables and functions should follow the naming convention: `ModuleName_[fnc/var]_Name`. Example: `AGMDefault_fnc_Medical` or `AntiLoot_var_Mode`
